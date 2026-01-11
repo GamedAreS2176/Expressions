@@ -1,0 +1,17 @@
+{
+  "name": "project-01-03",
+  "version": "1.0.0",
+  "description": "Notes API, User Creation API, Task API",
+  "main": "first.js",
+  "scripts": {
+    "first": "nodemon first.js",
+    "second": "nodemon second.js",
+    "third": "nodemon third.js"
+  },
+  "author": "Ujaan Mukherjee",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
